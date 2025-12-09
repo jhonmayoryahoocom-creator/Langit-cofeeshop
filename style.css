@@ -1,0 +1,65 @@
+.navbar {
+  background-color: #2c2c2c !important;
+}
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+}
+p {
+  line-height: 1.6;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+body {
+  background-color: #f5f5f5;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: white;
+}
+
+.btn-coffee:hover {
+  background-color: #543725;
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #2c2c2c;
+  padding: 15px;
+}
+
+.navbar-brand {
+  color: white;
+  font-size: 24px;
+}
+
+.hero {
+  padding: 50px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 32px;
+  color: brown;
+}
+
+
+
